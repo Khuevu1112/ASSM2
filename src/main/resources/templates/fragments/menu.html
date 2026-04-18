@@ -1,0 +1,41 @@
+<aside th:fragment="aside" class="left-sidebar" data-sidebarbg="skin5">
+    <div class="scroll-sidebar">
+        <nav class="sidebar-nav">
+            <ul id="sidebarnav" class="pt-4">
+
+                <li class="sidebar-item">
+                    <a class="sidebar-link waves-effect waves-dark sidebar-link"
+                       th:href="@{/products}" aria-expanded="false">
+                        <i class="mdi mdi-package-variant"></i>
+                        <span class="hide-menu">Danh sách sản phẩm</span>
+                    </a>
+                </li>
+
+                <li class="sidebar-item">
+                    <a class="sidebar-link waves-effect waves-dark sidebar-link"
+                       th:href="@{/products/add}" aria-expanded="false">
+                        <i class="mdi mdi-plus-circle"></i>
+                        <span class="hide-menu">Thêm sản phẩm</span>
+                    </a>
+                </li>
+
+                <li class="sidebar-item">
+                    <a class="sidebar-link waves-effect waves-dark sidebar-link"
+                       th:href="@{/danhmuc}" aria-expanded="false">
+                        <i class="mdi mdi-view-list"></i>
+                        <span class="hide-menu">Danh sách danh mục</span>
+                    </a>
+                </li>
+
+                <li class="sidebar-item">
+                    <a class="sidebar-link waves-effect waves-dark sidebar-link"
+                       th:href="@{/danhmuc/add}" aria-expanded="false">
+                        <i class="mdi mdi-folder-plus"></i>
+                        <span class="hide-menu">Thêm danh mục</span>
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+    </div>
+</aside>

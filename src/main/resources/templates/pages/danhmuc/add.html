@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Thêm danh mục</title>
+</head>
+<body>
+<div th:fragment="content">
+    <div class="card">
+        <form class="form-horizontal" th:action="@{/danhmuc/add}" enctype="multipart/form-data" method="post">
+            <div class="card-body">
+                <h4 class="card-title">Form thêm danh mục</h4>
+                <div class="form-group row mb-3">
+                    <label for="ten_dm" class="col-sm-3 text-end control-label col-form-label">Tên danh mục</label>
+                    <div class="col-sm-9">
+                        <input type="text" class="form-control" id="ten_dm" name="ten_dm"
+                               placeholder="Nhập tên danh mục" required />
+                    </div>
+                </div>
+                <div class="form-group row mb-3">
+                    <label for="file" class="col-sm-3 text-end control-label col-form-label">Hình ảnh</label>
+                    <div class="col-sm-9">
+                        <input type="file" class="form-control" id="file" name="file" accept="image/*" />
+                    </div>
+                </div>
+            </div>
+            <div class="border-top">
+                <div class="card-body">
+                    <button type="submit" class="btn btn-primary">Lưu</button>
+                    <a th:href="@{/danhmuc}" class="btn btn-secondary">Hủy</a>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+</body>
+</html>
